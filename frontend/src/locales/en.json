@@ -1,0 +1,37 @@
+{
+  "appName": "Krishi Verify",
+  "tagline": "Verify Seeds. Protect Harvest.",
+  "getStarted": "Scan Seed Bag",
+  "voiceGuide": "Listen",
+  "offlineBadge": "Works Offline • Free for Farmers",
+  "roleLogin": "Role Login",
+  "voiceWelcome": "Welcome to Krishi Verify. Tap Scan Seed Bag to verify your seed batch.",
+  "nav": {
+    "scan": "Scan QR",
+    "test": "100-Seed Test",
+    "insights": "Insights",
+    "reports": "My Reports",
+    "allFeatures": "All Features ▾",
+    "login": "Login",
+    "online": "Online",
+    "offline": "Offline"
+  },
+  "verify": {
+    "title": "Batch Verification",
+    "safeTitle": "Verified Authentic",
+    "alertTitle": "High Risk / Duplicate Alert",
+    "sealValid": "Genuine Seed Bag • Official Seal Verified",
+    "sealInvalid": "Invalid Seal • Do Not Sow",
+    "batchId": "Batch ID",
+    "cropVariety": "Crop / Variety",
+    "expiryDate": "Expiry Date",
+    "totalScans": "Total Scans",
+    "reminder": "Keep purchase bill, bag tag & 100g seed sample safely.",
+    "nextTitle": "What To Do Next",
+    "step1": "Step 1 (Today): Save how many bags & acres you sow.",
+    "step2": "Step 2 (After 5 Days): Check 100 seeds in a wet cloth to test sprouting.",
+    "step3": "Step 3 (If <70 sprout): Generate a free complaint PDF.",
+    "btnStep1": "Step 1: Log Sowing →",
+    "btnStep2": "Step 2: 100-Seed Test (Day 5)"
+  }
+}

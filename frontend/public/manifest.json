@@ -1,0 +1,16 @@
+{
+  "name": "Krishi Verify",
+  "short_name": "KrishiVerify",
+  "description": "Offline-first agricultural seed verification & quality monitoring for Vidarbha",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2E7D32",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
